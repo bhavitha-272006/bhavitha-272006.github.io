@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chinni Bhavitha — AI Engineer &amp; ML Developer</title>
+<meta name="description" content="Portfolio of Chinni Bhavitha, an AI Engineer and AI/ML Engineer building end-to-end Machine Learning and Deep Learning systems. B.Tech CSE (AI & ML), MITS.">
+<meta name="keywords" content="AI Engineer, AI/ML Engineer, Machine Learning, Deep Learning, Chinni Bhavitha, Portfolio">
+<meta name="author" content="Chinni Bhavitha">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chinni Bhavitha — AI Engineer & ML Developer">
+<meta property="og:description" content="Building intelligent AI systems through Machine Learning, Deep Learning, NLP and Generative AI.">
+<meta property="og:image" content="assets/og-preview.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= LOADING SCREEN ================= -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <span class="loader-bracket">[</span>
+    <span class="loader-text" id="loaderText">import chinni_bhavitha</span>
+    <span class="loader-bracket">]</span>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+  </div>
+</div>
+
+<!-- ================= SCROLL PROGRESS ================= -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ================= CURSOR GLOW ================= -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ================= NAVIGATION ================= -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>CB<span class="logo-bracket">/&gt;</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-section="home">Home</a>
+      <a href="#about" class="nav-link" data-section="about">About</a>
+      <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+      <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+      <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+      <a href="#education" class="nav-link" data-section="education">Education</a>
+      <a href="#certifications" class="nav-link" data-section="certifications">Certifications</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HOME / HERO ================= -->
+<section id="home" class="hero">
+  <canvas id="particleCanvas" class="particle-canvas" aria-hidden="true"></canvas>
+  <div class="hero-container">
+    <div class="hero-text">
+      <p class="hero-greeting reveal-up" style="--d:0.02s">Hello, it's me</p>
+      <h1 class="hero-name reveal-up" style="--d:0.05s">Chinni Bhavitha</h1>
+      <div class="hero-role reveal-up" style="--d:0.1s">
+        <span>And I'm an</span>
+        <span id="typedRole" class="typed-role">AI Engineer</span><span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-desc reveal-up" style="--d:0.15s">
+        Third-year B.Tech (CSE — AI &amp; ML) student who ships end-to-end ML applications, NLP pipelines,
+        and Retrieval-Augmented Generation systems &mdash; not just notebooks.
+      </p>
+
+      <div class="hero-social reveal-up" style="--d:0.2s">
+        <a href="https://github.com/bhavitha-272006" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 11 .6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0023.5 12c0-6.4-5.1-11.5-11.5-11.5z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/chinni-bhavitha-09a47b32b" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.5-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2 2 0 110-4 2 2 0 010 4zM7.1 20.4H3.6V9h3.5v11.4z"/></svg>
+        </a>
+        <a href="mailto:chinnibhavitha2006@gmail.com" class="social-icon" aria-label="Email">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6l9 7 9-7M3 6h18v12H3V6z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="tel:+919390286782" class="social-icon" aria-label="Phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.1-8.7A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .3 2 .7 2.9a2 2 0 01-.4 2.1L8 10.1a16 16 0 006 6l1.4-1.4a2 2 0 012.1-.4c.9.4 1.9.6 2.9.7a2 2 0 011.7 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-actions reveal-up" style="--d:0.25s">
+        <a href="Chinni_Bhavitha_Resume.pdf" download class="btn btn-primary ripple">
+          <span>Download Résumé</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3v13m0 0l-5-5m5 5l5-5M4 21h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost ripple">
+          <span>Contact Me</span>
+        </a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap reveal-up" style="--d:0.1s">
+      <div class="hero-photo-ring">
+        <img src="profile.jpg" alt="Chinni Bhavitha" class="hero-photo">
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+    <span></span>
+  </a>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section about">
+  <div class="section-inner">
+    <h2 class="section-title reveal-up">About</h2>
+    <div class="about-grid">
+      <div class="about-copy reveal-up">
+        <p>
+          I am an aspiring AI Engineer passionate about building intelligent systems using 
+          Artificial Intelligence and Machine Learning. I enjoy learning concepts from the 
+          fundamentals and applying them through practical projects that strengthen my problem-
+          solving skills.
+        </p>
+        <p>
+          My areas of interest include Machine Learning, Deep Learning, Computer Vision, 
+          Large Language Models (LLMs), Natural Language Processing (NLP), and Retrieval-
+          Augmented Generation (RAG). I continuously explore new AI technologies, work on 
+          hands-on projects, and improve my technical skills through consistent learning and 
+          coding practice.
+        </p>
+        <p>
+          I believe that great software is built through curiosity, continuous improvement, 
+          and practical experience. My goal is to develop AI-powered applications that solve 
+          real-world problems while growing into a skilled AI Engineer.
+        </p>
+        <div class="about-focus">
+          <span class="focus-chip">Machine Learning</span>
+          <span class="focus-chip">Deep Learning</span>
+          <span class="focus-chip">NLP</span>
+          <span class="focus-chip">LLMs</span>
+          <span class="focus-chip">RAG Systems</span>
+        </div>
+      </div>
+      <div class="about-stats reveal-up">
+        <div class="stat-card">
+          <span class="stat-number" data-count="9.38" data-decimals="2">0</span>
+          <span class="stat-label">CGPA / 10.0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-count="4">0</span>
+          <span class="stat-label">End-to-End ML Projects</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-count="16" data-suffix="+">0</span>
+          <span class="stat-label">AI/ML Certifications</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-count="100" data-suffix="%">0</span>
+          <span class="stat-label">Recall — Fraud &amp; Cancer Models</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section skills">
+  <div class="section-inner">
+    <h2 class="section-title reveal-up">Skills</h2>
+    <p class="section-sub reveal-up">Tools and concepts I reach for when building real ML systems.</p>
+
+    <div class="skills-grid">
+
+      <div class="skill-group reveal-up">
+        <h3 class="skill-group-title">Programming &amp; Database</h3>
+        <div class="skill-tiles">
+          <div class="skill-tile">
+            <div class="skill-tile-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" loading="lazy"></div>
+            <span class="skill-tile-label">Python</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL" loading="lazy"></div>
+            <span class="skill-tile-label">SQL</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" loading="lazy"></div>
+            <span class="skill-tile-label">C</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal-up">
+        <h3 class="skill-group-title">Machine Learning &amp; AI Libraries</h3>
+        <div class="skill-tiles">
+          <div class="skill-tile">
+            <div class="skill-tile-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" loading="lazy"></div>
+            <span class="skill-tile-label">Scikit-learn</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon skill-tile-icon-custom"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20V13M22 20V7"/></svg></div>
+            <span class="skill-tile-label">XGBoost</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" loading="lazy"></div>
+            <span class="skill-tile-label">PyTorch</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" loading="lazy"></div>
+            <span class="skill-tile-label">Pandas</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" loading="lazy"></div>
+            <span class="skill-tile-label">NumPy</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" loading="lazy"></div>
+            <span class="skill-tile-label">Matplotlib</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon skill-tile-icon-custom"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c2-1 3-5 5-5s2 4 4 4 2-6 5-6 3 5 5 5"/></svg></div>
+            <span class="skill-tile-label">Seaborn</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal-up">
+        <h3 class="skill-group-title">AI / ML Concepts</h3>
+        <div class="skill-tiles">
+          <div class="skill-tile">
+            <div class="skill-tile-icon skill-tile-icon-custom"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="6" r="1.6"/><circle cx="4" cy="12" r="1.6"/><circle cx="4" cy="18" r="1.6"/><circle cx="12" cy="9" r="1.6"/><circle cx="12" cy="15" r="1.6"/><circle cx="20" cy="12" r="1.6"/><path d="M5.4 6.6L10.6 8.7M5.4 11.4L10.6 9.6M5.4 12.6L10.6 14.4M5.4 17.4L10.6 15.6M13.4 9L18.6 11.2M13.4 15L18.6 12.8"/></svg></div>
+            <span class="skill-tile-label">Deep Learning</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon skill-tile-icon-custom"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/><path d="M7 9h10M7 13h6"/></svg></div>
+            <span class="skill-tile-label">Natural Language Processing</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon skill-tile-icon-custom"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
+            <span class="skill-tile-label">Computer Vision</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon skill-tile-icon-custom"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2 5 5 .5-4 3.5 1 5-4-3-4 3 1-5-4-3.5 5-.5z"/></svg></div>
+            <span class="skill-tile-label">LLMs</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon skill-tile-icon-custom"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6M12 19h8"/></svg></div>
+            <span class="skill-tile-label">Prompt Engineering</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon skill-tile-icon-custom"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg></div>
+            <span class="skill-tile-label">RAG</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon skill-tile-icon-custom"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4-8 4-8-4z"/><path d="M4 11l8 4 8-4M4 15l8 4 8-4"/></svg></div>
+            <span class="skill-tile-label">Vector Databases</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal-up">
+        <h3 class="skill-group-title">ML Best Practices</h3>
+        <div class="skill-tiles">
+          <div class="skill-tile">
+            <div class="skill-tile-icon skill-tile-icon-custom"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
+            <span class="skill-tile-label">Model Evaluation</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon skill-tile-icon-custom"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="1.8" fill="currentColor"/><circle cx="16" cy="12" r="1.8" fill="currentColor"/><circle cx="10" cy="18" r="1.8" fill="currentColor"/></svg></div>
+            <span class="skill-tile-label">Feature Engineering</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon skill-tile-icon-custom"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0115-6.7M21 12a9 9 0 01-15 6.7"/><path d="M3 4v5h5M21 20v-5h-5"/></svg></div>
+            <span class="skill-tile-label">Cross Validation</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon skill-tile-icon-custom"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><circle cx="17.5" cy="17.5" r="3.2"/><path d="M20 20l2 2"/></svg></div>
+            <span class="skill-tile-label">GridSearchCV</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon skill-tile-icon-custom"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15h6M4 15l3-3M4 15l3 3"/><path d="M20 9h-6M20 9l-3-3M20 9l-3 3"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg></div>
+            <span class="skill-tile-label">SMOTE</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal-up">
+        <h3 class="skill-group-title">Tools &amp; Version Control</h3>
+        <div class="skill-tiles">
+          <div class="skill-tile">
+            <div class="skill-tile-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" loading="lazy"></div>
+            <span class="skill-tile-label">Git</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" loading="lazy" style="filter:brightness(0) invert(1);"></div>
+            <span class="skill-tile-label">GitHub</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter Notebook" loading="lazy"></div>
+            <span class="skill-tile-label">Jupyter Notebook</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecolab/googlecolab-original.svg" alt="Google Colab" loading="lazy"></div>
+            <span class="skill-tile-label">Google Colab</span>
+          </div>
+          <div class="skill-tile">
+            <div class="skill-tile-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" loading="lazy"></div>
+            <span class="skill-tile-label">VS Code</span>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="section projects">
+  <div class="section-inner">
+    <h2 class="section-title reveal-up">Featured Projects</h2>
+    <p class="section-sub reveal-up">Four end-to-end builds — from raw data to an evaluated, working system.</p>
+
+    <div class="project-grid">
+
+      <!-- Project 1 -->
+      <article class="project-card reveal-up">
+        <div class="project-head">
+          <div class="project-icon" style="--icon-a:var(--accent-cyan); --icon-b:var(--accent-violet);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/>
+            </svg>
+          </div>
+          <span class="project-index">01</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">PDF RAG Chatbot</h3>
+          <div class="project-badges">
+            <span class="badge">Python</span><span class="badge">LLM</span><span class="badge">RAG</span><span class="badge">Vector Database</span><span class="badge">NLP</span>
+          </div>
+          <p class="project-overview">
+            A chatbot that answers questions from any uploaded PDF using a full Retrieval-Augmented
+            Generation pipeline — chunking, embeddings, and context retrieval feeding an LLM.
+          </p>
+          <div class="project-details">
+            <div class="detail-block">
+              <h4>Key Features</h4>
+              <ul>
+                <li>PDF upload &amp; automatic chunking</li>
+                <li>Vector embeddings for each chunk</li>
+                <li>Cosine-similarity semantic search</li>
+                <li>Context-grounded question answering</li>
+              </ul>
+            </div>
+            <div class="detail-block">
+              <h4>Technical Challenges</h4>
+              <ul>
+                <li>Choosing chunk size/overlap for coherent retrieval</li>
+                <li>Ranking retrieved context by relevance, not just similarity score</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/bhavitha-272006/pdf-rag-chatbot" target="_blank" rel="noopener" class="link-btn ripple">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 11 .6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0023.5 12c0-6.4-5.1-11.5-11.5-11.5z"/></svg>
+              GitHub
+            </a>
+            <button class="link-btn link-btn-outline ripple project-toggle" aria-expanded="false">
+              <span>Project Details</span>
+              <svg class="toggle-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card reveal-up">
+        <div class="project-head">
+          <div class="project-icon" style="--icon-a:var(--accent-violet); --icon-b:var(--accent-cyan);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l8 4v6c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V6z"/><path d="M9.5 12l2 2 4-4"/>
+            </svg>
+          </div>
+          <span class="project-index">02</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Credit Card Fraud Detection</h3>
+          <div class="project-badges">
+            <span class="badge">Python</span><span class="badge">Scikit-learn</span><span class="badge">XGBoost</span><span class="badge">SMOTE</span><span class="badge">Feature Engineering</span>
+          </div>
+          <p class="project-overview">
+            An end-to-end fraud detection pipeline on a highly imbalanced dataset (99% normal / 1% fraud),
+            engineered and evaluated with medical-grade rigor rather than accuracy alone.
+          </p>
+          <div class="project-stats">
+            <div class="stat-pill"><strong>100%</strong><span>Recall</span></div>
+            <div class="stat-pill"><strong>100%</strong><span>ROC-AUC</span></div>
+          </div>
+          <div class="project-details">
+            <div class="detail-block">
+              <h4>Key Features</h4>
+              <ul>
+                <li>Full end-to-end ML pipeline, raw data to evaluation</li>
+                <li>Engineered features: <code>is_night</code>, <code>high_amount</code>, <code>amount_log</code></li>
+                <li>SMOTE inside an sklearn Pipeline — no data leakage</li>
+              </ul>
+            </div>
+            <div class="detail-block">
+              <h4>Technical Challenges</h4>
+              <ul>
+                <li>Handling extreme class imbalance without leaking test information</li>
+                <li>Optimizing for Recall so fraud cases aren't missed</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/bhavitha-272006/ml-projects" target="_blank" rel="noopener" class="link-btn ripple">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 11 .6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0023.5 12c0-6.4-5.1-11.5-11.5-11.5z"/></svg>
+              GitHub
+            </a>
+            <button class="link-btn link-btn-outline ripple project-toggle" aria-expanded="false">
+              <span>Project Details</span>
+              <svg class="toggle-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card reveal-up">
+        <div class="project-head">
+          <div class="project-icon" style="--icon-a:var(--accent-cyan); --icon-b:var(--accent-violet);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 00-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z"/><path d="M8 12h2l1.5-3L13 15l1.5-3H16"/>
+            </svg>
+          </div>
+          <span class="project-index">03</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Breast Cancer Detection</h3>
+          <div class="project-badges">
+            <span class="badge">Python</span><span class="badge">Scikit-learn</span><span class="badge">KNN</span><span class="badge">GridSearchCV</span><span class="badge">Pipeline</span>
+          </div>
+          <p class="project-overview">
+            A medical classification model predicting malignant vs. benign tumors from 30 diagnostic
+            measurements, tuned with patient safety as the guiding metric.
+          </p>
+          <div class="project-stats">
+            <div class="stat-pill"><strong>100%</strong><span>Recall</span></div>
+            <div class="stat-pill"><strong>97.37%</strong><span>Accuracy</span></div>
+          </div>
+          <div class="project-details">
+            <div class="detail-block">
+              <h4>Key Features</h4>
+              <ul>
+                <li>Medical classification from 30 measurements</li>
+                <li><code>StandardScaler → KNN</code> sklearn Pipeline to prevent leakage</li>
+                <li>Hyperparameter tuning via GridSearchCV</li>
+              </ul>
+            </div>
+            <div class="detail-block">
+              <h4>Technical Challenges</h4>
+              <ul>
+                <li>Prioritizing Recall over accuracy for medical safety</li>
+                <li>Selecting <code>k</code> without overfitting a small dataset</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/bhavitha-272006/ml-projects" target="_blank" rel="noopener" class="link-btn ripple">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 11 .6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0023.5 12c0-6.4-5.1-11.5-11.5-11.5z"/></svg>
+              GitHub
+            </a>
+            <button class="link-btn link-btn-outline ripple project-toggle" aria-expanded="false">
+              <span>Project Details</span>
+              <svg class="toggle-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="project-card reveal-up">
+        <div class="project-head">
+          <div class="project-icon" style="--icon-a:var(--accent-violet); --icon-b:var(--accent-cyan);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16v16H4z"/><path d="M4 6l8 6 8-6"/><path d="M4 18l6-5M20 18l-6-5" stroke-dasharray="2 2"/>
+            </svg>
+          </div>
+          <span class="project-index">04</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Spam SMS Detection</h3>
+          <div class="project-badges">
+            <span class="badge">Python</span><span class="badge">NLP</span><span class="badge">TF-IDF</span><span class="badge">Machine Learning</span>
+          </div>
+          <p class="project-overview">
+            An NLP classifier that flags spam SMS messages, built with a full text-preprocessing
+            pipeline and compared across multiple classification algorithms.
+          </p>
+          <div class="project-details">
+            <div class="detail-block">
+              <h4>Key Features</h4>
+              <ul>
+                <li>Text cleaning &amp; tokenization</li>
+                <li>Stop-word removal + TF-IDF vectorization</li>
+                <li>Spam / ham classification</li>
+              </ul>
+            </div>
+            <div class="detail-block">
+              <h4>Technical Challenges</h4>
+              <ul>
+                <li>Comparing algorithms to find the best fit for short, noisy text</li>
+                <li>Avoiding overfitting to dataset-specific spam phrasing</li>
+              </ul>
+            </div>
+            <div class="detail-block live-demo-block">
+              <h4>Try It Live <span class="live-demo-note">— runs the actual TF-IDF + Logistic Regression math in your browser</span></h4>
+              <textarea id="spamDemoInput" class="live-demo-input" rows="3" placeholder="Type or paste a message, e.g. &quot;Congratulations, you've won a free prize, click here to claim now&quot;"></textarea>
+              <div class="live-demo-actions">
+                <button type="button" id="spamDemoBtn" class="link-btn link-btn-outline ripple">Classify Message</button>
+                <div id="spamDemoResult" class="live-demo-result" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/bhavitha-272006/ml-projects" target="_blank" rel="noopener" class="link-btn ripple">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 11 .6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0023.5 12c0-6.4-5.1-11.5-11.5-11.5z"/></svg>
+              GitHub
+            </a>
+            <button class="link-btn link-btn-outline ripple project-toggle" aria-expanded="false">
+              <span>Project Details</span>
+              <svg class="toggle-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- ============ CURRENTLY BUILDING ============ -->
+    <div class="current-build reveal-up">
+      <div class="current-build-glow" aria-hidden="true"></div>
+      <div class="current-build-status">
+        <span class="pulse-dot"></span> Currently In Development
+      </div>
+      <h3 class="current-build-title">Athena AI</h3>
+      <p class="current-build-desc">
+        An intelligent personal AI assistant designed to organize daily life, remember user
+        preferences, summarize documents, manage goals, and provide career guidance &mdash; a
+        personalized AI operating system built on modern AI technologies.
+      </p>
+      <div class="current-build-tags">
+        <span class="badge">Personal AI Assistant</span>
+        <span class="badge">LLMs</span>
+        <span class="badge">Memory &amp; Preferences</span>
+        <span class="badge">Document Summarization</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" class="section experience">
+  <div class="section-inner">
+    <h2 class="section-title reveal-up">Experience</h2>
+    <div class="experience-item reveal-up">
+      <div class="experience-marker"></div>
+      <div class="experience-content">
+        <h3 class="experience-role">AI/ML Internship Journey — Infosys Springboard</h3>
+        <p class="experience-meta">16 AI/ML certifications completed</p>
+        <p class="experience-desc">
+          Ongoing, self-paced track through Infosys Springboard's AI/ML curriculum, applying concepts
+          directly to the ML pipelines and NLP systems built alongside it.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education" class="section education">
+  <div class="section-inner">
+    <h2 class="section-title reveal-up">Education</h2>
+    <div class="timeline">
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-tag">Currently Pursuing — 3rd Year</span>
+          <h3>Bachelor of Technology</h3>
+          <p class="timeline-sub">Computer Science &amp; Engineering — Artificial Intelligence &amp; Machine Learning</p>
+          <p class="timeline-org">Madanapalle Institute of Technology &amp; Science (Autonomous)</p>
+          <span class="timeline-cgpa">CGPA: 9.38 / 10.0</span>
+        </div>
+      </div>
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-tag">2022 &ndash; 2024</span>
+          <h3>Intermediate (12th)</h3>
+          <p class="timeline-org">Dr. B.J.S.R Junior College</p>
+          <span class="timeline-cgpa">Percentage: 96%</span>
+        </div>
+      </div>
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-tag">2022</span>
+          <h3>SSC (10th)</h3>
+          <p class="timeline-org">Fathima English Medium High School</p>
+          <span class="timeline-cgpa">Percentage: 91%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATIONS ================= -->
+<section id="certifications" class="section certifications">
+  <div class="section-inner">
+    <h2 class="section-title reveal-up">Certifications</h2>
+    <div class="cert-grid">
+      <a href="certificate-nptel-joy-of-computing-python.pdf" target="_blank" rel="noopener" class="cert-card reveal-up">
+        <h3>NPTEL</h3>
+        <p>The Joy of Computing Using Python</p>
+        <span class="cert-score">Score: 90%</span>
+        <span class="cert-tag">Govt. of India Recognized</span>
+        <span class="cert-view">View Certificate &rarr;</span>
+      </a>
+      <a href="certificate-nptel-incubation-entrepreneurship.pdf" target="_blank" rel="noopener" class="cert-card reveal-up">
+        <h3>NPTEL</h3>
+        <p>Understanding Incubation &amp; Entrepreneurship</p>
+        <span class="cert-score">Score: 96%</span>
+        <span class="cert-tag">Govt. of India Recognized</span>
+        <span class="cert-view">View Certificate &rarr;</span>
+      </a>
+      <div class="cert-card">
+        <h3>IBM SkillsBuild</h3>
+        <p>AI Fundamentals</p>
+        <span class="cert-tag">IBM Certified</span>
+      </div>
+      <a href="certificate-infosys-springboard-all.pdf" target="_blank" rel="noopener" class="cert-card reveal-up">
+        <h3>Infosys Springboard</h3>
+        <p>16 AI/ML Certifications</p>
+        <span class="cert-tag">AI Internship Journey</span>
+        <span class="cert-view">View Certificates &rarr;</span>
+      </a>
+      <a href="certificate-analytics-vidhya-ml.jpg" target="_blank" rel="noopener" class="cert-card reveal-up">
+        <h3>Analytics Vidhya</h3>
+        <p>Machine Learning Certification Course for Beginners</p>
+        <span class="cert-view">View Certificate &rarr;</span>
+      </a>
+      <a href="certificate-simplilearn-intro-ai.jpg" target="_blank" rel="noopener" class="cert-card reveal-up">
+        <h3>Simplilearn</h3>
+        <p>Introduction to Artificial Intelligence</p>
+        <span class="cert-view">View Certificate &rarr;</span>
+      </a>
+      <a href="certificate-simplilearn-ml-python.jpg" target="_blank" rel="noopener" class="cert-card reveal-up">
+        <h3>Simplilearn</h3>
+        <p>Machine Learning Using Python</p>
+        <span class="cert-view">View Certificate &rarr;</span>
+      </a>
+      <a href="certificate-eduskills-robotics-ai-iot.jpg" target="_blank" rel="noopener" class="cert-card reveal-up">
+        <h3>EduSkills</h3>
+        <p>Advanced Robotics Using AI &amp; IoT — Virtual Internship</p>
+        <span class="cert-tag">AICTE &middot; Grade: O</span>
+        <span class="cert-view">View Certificate &rarr;</span>
+      </a>
+      <a href="certificate-sololearn-python.jpg" target="_blank" rel="noopener" class="cert-card reveal-up">
+        <h3>Sololearn</h3>
+        <p>Introduction to Python</p>
+        <span class="cert-view">View Certificate &rarr;</span>
+      </a>
+      <a href="certificate-hackerrank-python.jpg" target="_blank" rel="noopener" class="cert-card reveal-up">
+        <h3>HackerRank</h3>
+        <p>Python (Basic) Skill Certification</p>
+        <span class="cert-view">View Certificate &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section contact">
+  <div class="section-inner">
+    <h2 class="section-title reveal-up">Contact</h2>
+    <p class="section-sub reveal-up">Open to AI Engineer, ML Engineer, and NLP internship opportunities.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal-up">
+        <a href="mailto:chinnibhavitha2006@gmail.com" class="contact-line">
+          <span class="contact-icon">✉</span> chinnibhavitha2006@gmail.com
+        </a>
+        <a href="tel:+919390286782" class="contact-line">
+          <span class="contact-icon">☎</span> +91 93902 86782
+        </a>
+        <span class="contact-line contact-static">
+          <span class="contact-icon">📍</span> Kadapa, Andhra Pradesh, India
+        </span>
+        <a href="https://github.com/bhavitha-272006" target="_blank" rel="noopener" class="contact-line">
+          <span class="contact-icon">⌥</span> github.com/bhavitha-272006
+        </a>
+        <a href="https://linkedin.com/in/chinni-bhavitha-09a47b32b" target="_blank" rel="noopener" class="contact-line">
+          <span class="contact-icon">in</span> linkedin.com/in/chinni-bhavitha-09a47b32b
+        </a>
+      </div>
+
+      <div class="contact-form-wrap reveal-up">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="cf-name">Name</label>
+            <input type="text" id="cf-name" name="name" required autocomplete="name">
+          </div>
+          <div class="form-row">
+            <label for="cf-email">Email</label>
+            <input type="email" id="cf-email" name="email" required autocomplete="email">
+          </div>
+          <div class="form-row">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary ripple" id="cfSubmit">
+            <span>Send Message</span>
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-inner">
+    <p>Designed and Developed by <strong>CHINNI BHAVITHA</strong></p>
+    <p class="footer-tag">Building AI for a Better Tomorrow.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 19V5M12 5l-7 7M12 5l7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
