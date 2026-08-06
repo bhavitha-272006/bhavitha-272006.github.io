@@ -467,11 +467,78 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .current-build-tags{ display:flex; flex-wrap:wrap; gap:8px; position:relative; z-index:1; }
 
 /* ============================= EXPERIENCE ============================= */
-.experience-item{ display:flex; gap:22px; }
-.experience-marker{ width:14px; height:14px; border-radius:50%; background:var(--accent-cyan); margin-top:6px; flex-shrink:0; box-shadow:0 0 0 4px rgba(0,229,255,0.15); }
-.experience-role{ font-family:var(--font-display); font-size:1.25rem; font-weight:600; margin-bottom:6px; }
-.experience-meta{ font-family:var(--font-mono); font-size:0.82rem; color:var(--accent-violet); margin-bottom:10px; }
-.experience-desc{ color:var(--text-muted); max-width:600px; }
+.exp-timeline{ position:relative; padding-left:64px; display:flex; flex-direction:column; gap:34px; }
+.exp-timeline::before{
+  content:""; position:absolute; left:23px; top:10px; bottom:10px; width:2px;
+  background:linear-gradient(var(--accent-cyan), var(--accent-violet)); opacity:0.35;
+}
+.exp-item{ position:relative; }
+
+.exp-icon-wrap{
+  position:absolute; left:-64px; top:0; width:48px; height:48px;
+  display:flex; align-items:center; justify-content:center;
+}
+.exp-icon{
+  position:relative; z-index:1; width:44px; height:44px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  background:var(--bg-surface-2); border:1px solid var(--glass-border);
+  color:var(--accent-cyan);
+  box-shadow:0 0 0 4px var(--bg-void);
+  transition:transform 0.4s var(--ease-out), border-color 0.35s ease, color 0.35s ease, box-shadow 0.35s ease;
+}
+.exp-icon-pulse{
+  position:absolute; inset:0; border-radius:50%;
+  background:rgba(0,255,163,0.18);
+  animation:expPulse 2.2s ease-out infinite;
+}
+@keyframes expPulse{
+  0%{ transform:scale(0.7); opacity:0.9; }
+  100%{ transform:scale(1.9); opacity:0; }
+}
+.exp-icon-wrap--live .exp-icon{ border-color:rgba(0,255,163,0.5); color:var(--success); }
+
+.exp-card{
+  position:relative; background:var(--glass-bg); border:1px solid var(--glass-border);
+  border-radius:var(--radius-lg); padding:26px 28px; overflow:hidden;
+  transition:transform 0.4s var(--ease-out), border-color 0.35s ease, box-shadow 0.4s var(--ease-out);
+}
+.exp-card::before{
+  content:""; position:absolute; top:0; left:0; right:0; height:3px;
+  background:linear-gradient(90deg, var(--accent-cyan), var(--accent-violet));
+  opacity:0; transition:opacity 0.35s ease;
+}
+.exp-item:hover .exp-card{
+  transform:translateY(-6px);
+  border-color:var(--glass-border-hover);
+  box-shadow:0 20px 50px -20px rgba(0,229,255,0.25);
+}
+.exp-item:hover .exp-card::before{ opacity:0.8; }
+.exp-item:hover .exp-icon{ transform:scale(1.12) rotate(-6deg); border-color:var(--glass-border-hover); color:var(--accent-cyan); }
+
+.exp-card-top{ display:flex; justify-content:flex-end; margin-bottom:2px; }
+.exp-status{
+  display:inline-flex; align-items:center; gap:6px; font-family:var(--font-mono); font-size:0.72rem;
+  padding:5px 12px; border-radius:100px; white-space:nowrap;
+}
+.exp-status--live{ color:var(--success); background:rgba(0,255,163,0.1); border:1px solid rgba(0,255,163,0.3); }
+.exp-status--done{ color:var(--accent-cyan); background:rgba(0,229,255,0.08); border:1px solid rgba(0,229,255,0.25); }
+.exp-status .pulse-dot{ width:6px; height:6px; }
+
+.exp-role{ font-family:var(--font-display); font-size:1.2rem; font-weight:600; margin-top:2px; margin-bottom:4px; }
+.exp-org{ color:var(--accent-violet); font-size:0.92rem; font-weight:500; margin-bottom:4px; }
+.exp-duration{ display:inline-block; font-family:var(--font-mono); font-size:0.75rem; color:var(--text-faint); margin-bottom:14px; }
+.exp-desc{ display:flex; flex-direction:column; gap:6px; max-width:560px; }
+.exp-desc li{ font-size:0.9rem; color:var(--text-muted); padding-left:16px; position:relative; }
+.exp-desc li::before{ content:"›"; position:absolute; left:0; color:var(--accent-cyan); }
+
+@media (max-width:640px){
+  .exp-timeline{ padding-left:50px; }
+  .exp-timeline::before{ left:17px; }
+  .exp-icon-wrap{ left:-50px; width:36px; height:36px; }
+  .exp-icon{ width:36px; height:36px; }
+  .exp-icon svg{ width:18px; height:18px; }
+  .exp-card{ padding:20px 18px; }
+}
 
 /* ============================= EDUCATION TIMELINE ============================= */
 .timeline{ position:relative; padding-left:32px; }
