@@ -12,6 +12,8 @@ Welcome to my personal portfolio website! This portfolio showcases my projects, 
 
 ## 🚀 About Me
 
+who am i
+
 I am an aspiring AI Engineer passionate about Artificial Intelligence, Machine Learning, and Generative AI. I enjoy learning concepts from the fundamentals and applying them to build practical AI solutions.
 
 My interests include:
